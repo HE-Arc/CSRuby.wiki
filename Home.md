@@ -1,4 +1,4 @@
-Wiki du projet CSRuby(2020 - 2021) réalisé par Artan Sadiku, Nicolas Praz et Nicolas Minnig
+Wiki du projet CSRuby (2020 - 2021) réalisé par Artan Sadiku, Nicolas Praz et Nicolas Minnig
 
 Lien vers le site déployé : TODO
 
