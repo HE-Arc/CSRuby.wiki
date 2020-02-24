@@ -12,25 +12,30 @@ Lien vers le site déployé : TODO
 *  [Presentation]()
 
 # Dépendances
-Langages: HTML5, CSS 3, PHP et JavaScript.
+Langages: Python, HTML5, CSS 3, et JavaScript.
 
 Configuration du serveur local :
-* TODO
+* Laragon version 4.0.16 (utilisé pour MySQL)
+* virtualenv version 16.7.9
+* virtualenvwrapper-win version 1.2.5
+* Python version 3.8.1
+* MySQL version 5.7.24
 
 Configuration du serveur :
 * TODO
 
 Environnement de développement
-*  TODO
+* Atom version 1.44.0
 
 Outil(s)
-*  TODO
+* HeidiSQL version 10.2.0
 
 Toolkit(s)
-*  TODO
+* TODO
 
 Framework
-*  TODO
+* Django version 3.0.3
+* React.js version 16.12.0
 
 API(s)
-*  TODO
+*  [Steam Web API](https://steamcommunity.com/dev?l=french)
