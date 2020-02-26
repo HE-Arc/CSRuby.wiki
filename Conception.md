@@ -3,8 +3,8 @@ Nous avons prévu pour le uses cases trois acteurs principaux : Le visiteur, l'u
 [[https://github.com/HE-Arc/LANker/wiki/imgages/uses_cases.png|alt=UseCase]] 
 
 # Modèle des données
-## Modèle Entité Relation 
+## Modèle entité relation 
 [[https://github.com/HE-Arc/LANker/wiki/imgages/modele_entite_relation.png|alt=EntityRelation]] 
 
-## Modèle physique des données
+## Modèle logique des données
 [[https://github.com/HE-Arc/LANker/wiki/imgages/model_logique_de_donnees.png|alt=LogicalSchema]]
