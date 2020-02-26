@@ -5,7 +5,7 @@ Nous avons prévu pour le uses cases trois acteurs principaux : Le visiteur, l'u
 
 # Modèle des données
 ## Modèle entité relation 
-[[https://github.com/HE-Arc/CSRuby/wiki/images/modele_entite_relation.png|alt=EntityRelation]] 
+[[https://github.com/HE-Arc/CSRuby/wiki/images/model_entite_relation.png|alt=EntityRelation]] 
 
 ## Modèle logique des données
 [[https://github.com/HE-Arc/CSRuby/wiki/images/model_logique_de_donnees.png|alt=LogicalSchema]]
