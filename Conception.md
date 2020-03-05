@@ -1,4 +1,4 @@
-# Uses Cases
+# Use Cases
 Nous avons prévu pour le uses cases trois acteurs principaux : Le visiteur, l'utilisateur authentifié avec son compte, l'administrateur du site.
 
 [[https://github.com/HE-Arc/CSRuby/wiki/images/uses_cases.png|alt=UseCase]] 
