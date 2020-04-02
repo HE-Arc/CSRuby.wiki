@@ -29,6 +29,9 @@ Environnement de développement
 
 Outil(s)
 * HeidiSQL version 10.2.0
+* Mailtrap
+ * Email: csruby.hearc@gmail.com
+ * Mot de passe: csruby2020
 
 Toolkit(s)
 * TODO
