@@ -1,6 +1,6 @@
 Wiki du projet CSRuby (2020 - 2021) réalisé par Artan Sadiku, Nicolas Praz et Nicolas Minnig
 
-Lien vers le site déployé : TODO
+Lien vers le site déployé : https://csruby.srvz-webapp.he-arc.ch/
 
 # Table of content
 *  [Cahier des charges](Cahier_des_charges)
