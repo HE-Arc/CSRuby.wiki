@@ -566,7 +566,7 @@ Content :
 	"buy_item": "[boolean: true or false]",
 	"sell_item": "[boolean: true or false]",
 	"favorite_item": "[boolean: true or false]"
-	},
+	}
 }
 ```
 
