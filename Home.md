@@ -10,6 +10,7 @@ Lien vers le site déployé : https://csruby.srvz-webapp.he-arc.ch/
 *  [Déploiement](Deploiement)
 *  [État du logiciel et extensions possible](etatlogext)
 *  [Presentation]()
+*  [Documentation de l'API](Documentation_de_API)
 
 # Dépendances
 Langages: Python, HTML5, CSS 3, et JavaScript.
