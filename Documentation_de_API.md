@@ -45,19 +45,19 @@ axios({
 Registers a new user.
 Returns data about the created user and a token to temporarely uniquely authenticate the user.
 
-**URL** : auth/register
+**URL** : `auth/register`
 **Method** : `POST`
 
 **Data**
 ```
 {
-username=[string],
-email=[string],
-password=[string]
+username="[string]",
+email="[string]",
+password="[string]"
 }
 ```
 **Success Response** :
-* **Code** : 200
+* **Code** : `200 OK`
 * **Content** :
 ```json
 {
