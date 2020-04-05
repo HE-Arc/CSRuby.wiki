@@ -1,6 +1,5 @@
 # User
-## POST
-### Register User
+## Register User
 Registers a new user.
 Returns data about the created user and a token to temporarely uniquely authenticate the user.
 
@@ -16,7 +15,7 @@ email="[string]",
 password="[string]"
 }
 ```
-#### Success Response :
+### Success Response :
 Code : `200 OK`
 
 Content :
@@ -35,7 +34,7 @@ Content :
 }
 ```
  
-#### Error Response :
+### Error Response :
 Context : A user with the given email already exists 
 
 Code : `400 BAD REQUEST `
@@ -48,7 +47,7 @@ Content :
 }
 ```
 
-#### Sample Call :
+### Sample Call :
 ```javascript
 axios.defaults.xsrfCookieName = 'csrftoken';
 axios.defaults.xsrfHeaderName = 'X-CSRFToken';
