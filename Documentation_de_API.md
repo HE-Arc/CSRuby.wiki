@@ -2,16 +2,11 @@
 ## Example
 This is an example using `axios`, any other method can be used.
 
-```javscript
+```JavaScript
 axios({
-  method: 'patch',
-  url: '/items/action',
-  data: {
-    action: 'buy',
-    intention: 'add',
-    trade: 1,
-    authed_user: 1,
-  },
+  method: [method], // type is string
+  url: [url], // the endpoint to call
+  data: [data], // JavaScript object
 }).then((response) => {
   if(response.status === 200) {
     ...
