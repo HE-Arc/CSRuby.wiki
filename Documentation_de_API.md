@@ -371,6 +371,92 @@ axios({
   }
 });
 ```
+## Modify a user
+Modify user information. Returns data about the modified user.
+
+URL : `auth/user/{id}`
+
+Method : `PATCH`
+
+URL Parameters : id=[integer] where id is a unique identifier of the user
+
+Data :
+```
+{
+  username="[string]"
+  password="[string]"
+  steamid="[string]"
+}
+```
+
+### Success Response :
+
+Code : `200 OK`
+
+Content : 
+```json
+{
+"user":  {
+	"id":  4,
+	"email":  "test@test.ch",
+	"username":  "test",
+	"steamid":  null,
+	"date_joined":  "2020-03-31T19:14:14.366810Z",
+	"user_item_set":  [],
+	"items_to_buy":  null,
+	"items_to_sell":  null,
+	"favorite_items":  null
+	}
+}
+```
+
+### Error Response :
+
+Context : No user with given id exists
+
+Code : `500 INTERNAL SERVER ERROR `
+
+Content : 
+ 
+```json
+{
+"detail":  "User not found."
+}
+```
+
+## Delete a user
+Delete a user. Returns success message if user was delete.
+
+URL : `auth/user/{id}`
+
+Method : `DELETE`
+
+URL Parameters : id=[integer] where id is a unique identifier of the user
+
+### Success Response :
+
+Code : `200 OK`
+
+Content : 
+```json
+{
+"detail": "User was deleted successfully"}
+}
+```
+
+### Error Response :
+Context : No user with given id exists
+
+Code : `500 INTERNAL SERVER ERROR `
+
+Content : 
+ 
+```json
+{
+"detail":  "User not found."
+}
+```
+
 
 # Item
 ## Item details
