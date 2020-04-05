@@ -1,3 +1,28 @@
+# API calls
+## Example
+This is an example using `axios`, any other method can be used.
+
+```javscript
+axios({
+  method: 'patch',
+  url: '/items/action',
+  data: {
+    action: 'buy',
+    intention: 'add',
+    trade: 1,
+    authed_user: 1,
+  },
+}).then((response) => {
+  if(response.status === 200) {
+    ...
+  }
+}).catch((error) => {
+  if (error.response) {
+    ...
+  }
+});
+```
+
 # User
 ## Register User
 Registers a new user.
