@@ -49,10 +49,13 @@ Returns data about the created user and a token to temporarely uniquely authenti
 **Method** : `POST`
 
 **Data**
-* **username**=[string]
-* **email**=[string]
-* **password**=[string]
-
+```
+{
+username=[string],
+email=[string],
+password=[string]
+}
+```
 **Success Response** :
 * **Code** : 200
 * **Content** :
