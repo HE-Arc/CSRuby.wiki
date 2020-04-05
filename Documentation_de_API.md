@@ -424,9 +424,14 @@ URL : `items/search`
 Method : `GET`
 
 URL Parameters:
-```
-name="[string]"&rarity="[string]"&min_price="[float]"&max_price="[float]"&order_by="[string]"&offset="[int]"&limit="[int]"
-```
+* name="[string]"
+* rarity="[string]"
+* min_price="[float]"
+* max_price="[float]"
+* order_by="[string]"
+* offset="[int]"
+* limit="[int]"
+
 the parameters `rarity` and `order_by` can take the following values:
 * rarity
   * COG = Consumer grade
