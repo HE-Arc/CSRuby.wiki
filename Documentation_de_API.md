@@ -539,3 +539,164 @@ Example content:
     }
 ]
 ```
+## Fetch a trade (buy, sell, favorite)
+Fetch the trade of a user and item.
+Returns a success message and the trade if it has been found.
+
+URL : `items/action/[int: item's id]/[int: user's id]`
+
+Method : `GET`
+
+### Success Responses :
+Code : `200 OK`
+
+Content :
+
+```json
+{
+"detail": "Row found",
+"user_item":
+	{
+	"id": [int: trade's id],
+	"item": [int: item's id],
+	"user": [int: user's id],
+	"buy_created_at": "[datetime: date of creation]",
+	"sell_created_at": "[datetime: date of creation]",
+	"buy_item": [boolean: true or false],
+	"sell_item": [boolean: true or false],
+	"favorite_item": [boolean: true or false]
+	},
+}
+```
+
+Code : `204 NO CONTENT`
+
+Content :
+
+```json
+{
+"detail": "Row not found"
+}
+```
+ 
+### Error Response :
+Context : Missing / Incorrect parameters or other.
+
+Code : `500 INTERNAL SERVER ERROR`
+
+Content : 
+ 
+```json
+{
+"detail": "Unexpected error."
+}
+```
+
+## Create a trade (buy, sell, favorite)
+Create the trade on an item for a user.
+Returns a success message if the trade has been created.
+
+URL : `items/action`
+
+Method : `POST`
+
+Data :
+
+```json
+{
+action="[string: buy/sell/fav]",
+item_id="[int: item's id]",
+authed_user="[int: authed user's id]"
+}
+```
+
+### Success Response :
+Code : `200 OK`
+
+Content :
+
+```json
+{
+"detail": "Action successul",
+"action": "[string: buy/sell/fav]",
+}
+```
+ 
+### Error Response :
+Context : User or item not found.
+
+Code : `500 INTERNAL SERVER ERROR`
+
+Content : 
+ 
+```json
+{
+"detail": "Trade not found"
+}
+```
+
+Context : action failed or missing data.
+
+Code: `500 INTERNAL SERVER ERROR`
+
+Content:
+
+```json
+{
+"detail": "Unexpected error"
+}
+```
+## Modify a trade (buy, sell, favorite)
+Modifies the trade on an item for a user.
+Returns success message if the trade has been modified.
+
+URL : `items/action`
+
+Method : `PATCH`
+
+Data :
+```json
+{
+action="[string: buy/sell/fav]",
+intention="[string: add/remove]",
+trade="[int: user_item's id]",
+authed_user="[int: authed user's id]"
+}
+```
+
+### Success Response :
+Code : `200 OK`
+
+Content :
+
+```json
+{
+"detail": "[string : success message, depends on the action]",
+"action": "[string: buy/sell/fav]",
+}
+```
+ 
+### Error Response :
+Context : trade doesn't exist.
+
+Code : `500 INTERNAL SERVER ERROR`
+
+Content : 
+ 
+```json
+{
+"detail": "Trade not found"
+}
+```
+
+Context : action failed or missing data.
+
+Code: `500 INTERNAL SERVER ERROR`
+
+Content:
+
+```json
+{
+"detail": "Unexpected error"
+}
+```
