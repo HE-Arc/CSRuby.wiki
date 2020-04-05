@@ -46,6 +46,7 @@ Registers a new user.
 Returns data about the created user and a token to temporarely uniquely authenticate the user.
 
 **URL** : `auth/register`
+
 **Method** : `POST`
 
 **Data**
