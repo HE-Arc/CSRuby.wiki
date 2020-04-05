@@ -500,11 +500,6 @@ URL : `items/getMostExpensive`
 
 Method : `GET`
 
-Data :
-```
-{
-}
-```
 ### Success Response :
 Code : `200 OK`
 
