@@ -18,7 +18,7 @@ password="[string]"
 ### Success Response :
 Code : `200 OK`
 
-Content :
+Example content :
 
 ```json
 {
@@ -87,7 +87,7 @@ password="[string]"
 ### Success Response :
 Code : `200 OK`
 
-Content :
+Example content :
 
 ```json
 {
@@ -207,7 +207,7 @@ To log out a user a valid token must be passed to the `Authorisation` header in 
 
 Code : `200 OK`
 
-Content : 
+Example content : 
 ```json
 {
 "id":  20,
@@ -305,7 +305,7 @@ URL Parameters : id=[integer] where id is a unique identifier of the user
 
 Code : `200 OK`
 
-Content : 
+Example content : 
 ```json
 {
 "user":  {
@@ -368,7 +368,7 @@ Data :
 ### Success Response :
 Code : `200 OK`
 
-Content :
+Example content :
 
 ```json
 {
@@ -460,7 +460,7 @@ the parameters `rarity` and `order_by` can take the following values:
 ### Success Response :
 Code : `200 OK`
 
-Content :
+Example content :
 
 ```json
 [
@@ -508,7 +508,7 @@ Data :
 ### Success Response :
 Code : `200 OK`
 
-Content :
+Example content:
 
 ```json
 [
