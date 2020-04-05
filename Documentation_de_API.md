@@ -45,11 +45,11 @@ axios({
 Registers a new user.
 Returns data about the created user and a token to temporarely uniquely authenticate the user.
 
-**URL** : `auth/register`
+URL : `auth/register`
 
-**Method** : `POST`
+Method : `POST`
 
-**Data**
+Data
 ```
 {
 username="[string]",
@@ -57,9 +57,10 @@ email="[string]",
 password="[string]"
 }
 ```
-**Success Response** :
-* **Code** : `200 OK`
-* **Content** :
+### Success Response :
+Code : `200 OK`
+Content :
+
 ```json
 {
 "user": {
@@ -74,17 +75,18 @@ password="[string]"
 }
 ```
  
-**Error Response** :
-* **Context** : A user with the given email already exists 
-* **Code:** 400 BAD REQUEST 
-* **Content** :  
+### Error Response :
+Context : A user with the given email already exists 
+Code : 400 BAD REQUEST 
+Content : 
+ 
 ```json
 {
 "email":["cs ruby_ user with this email address already exists."]
 }
 ```
 
-**Sample Call** :
+### Sample Call :
 ```javascript
 axios.defaults.xsrfCookieName = 'csrftoken';
 axios.defaults.xsrfHeaderName = 'X-CSRFToken';
