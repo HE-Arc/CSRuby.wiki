@@ -351,3 +351,179 @@ axios({
   }
 });
 ```
+
+# Item
+## Item details
+Returns data about the item corresponding.
+
+URL : `items/<int:pk>`
+
+Method : `GET`
+
+Data :
+```
+{
+}
+```
+### Success Response :
+Code : `200 OK`
+
+Content :
+
+```json
+{
+    "item_id": 1,
+    "name": "AK-47 | Fire Serpent (Factory New)",
+    "item_image": "/static/csruby_frontend_app/images/ak_47_sep_fire_serpent_prth_factory_new_prth.png",
+    "rarity": "COV",
+    "lowest_price": 1276.22,
+    "lowest_prices": [{"lowest_price": 1252.71},{"lowest_price": 1212.42},...],
+    "median_prices": [{"median_price": 1252.71},{"median_price": 1212.42},...],
+    "timestamps": [{"timestamp": "2020-02-23T18:39:07Z"},{"timestamp": "2020-02-25T00:09:55Z"},...],
+    "buyers": [{
+            "id": 1,
+            "user__id": 2,
+            "user__email": "user@csruby.ch",
+            "user__username": "User",
+            "buy_created_at": "2020-04-05T15:48:29.930294Z"
+            },...],
+    "sellers": [{
+            "id": 1,
+            "user__id": 2,
+            "user__email": "user@csruby.ch",
+            "user__username": "User",
+            "sell_created_at": "2020-04-05T16:09:24.020730Z"
+            },...],
+    "favorite_users": [{
+            "id": 1,
+            "user__id": 2,
+            "user__email": "user@csruby.ch",
+            "user__username": "User"
+            },...]
+}
+```
+
+### Error Response :
+Context : A item that doesn't exist.
+
+Code : `404 Not Found `
+
+Content :
+
+```json
+{
+    "detail": "Not found."
+}
+```
+
+## Item research
+Returns data about the items corresponding to the searching parameters.
+
+URL : `items/search`
+
+Method : `GET`
+
+Data :
+```
+{
+name="[string]",
+rarity="[string]",
+min_price="[float]",
+max_price="[float]",
+order_by="[string]",
+offset="[int]",
+limit="[int]"
+}
+```
+the parameters `rarity` and `order_by` can take the following values:
+* rarity
+  * COG = Consumer grade
+  * ING = Industrial grade
+  * MIS = Mil-spec
+  * RST = Restricted
+  * CLA= Classified
+  * COV = Covert
+  * EXR = Exceedingly Rare
+  * CON = Contraband
+  * RES = Remarkable Sticker
+  * HGS = High Grade Sticker
+  * EXS = Extraordinary Sticker
+  * EXG = Extraordinary Gloves
+  * CRT = Crate
+* order_by
+  * name = alphabetical order
+  * name_reverse = reverse alphabetical order
+  * price = price ascending
+  * price_reverse = price descending
+  * rarity = rarity ascending
+  * rarity_reverse = rarity descending
+### Success Response :
+Code : `200 OK`
+
+Content :
+
+```json
+[
+    {
+        "item_id": 100,
+        "name": "★ StatTrak™ Ursus Knife | Slaughter (Minimal Wear)",
+        "item_image": "/static/csruby_frontend_app/images/star_stattrak_ursus_knife_sep_slaughter_prth_minimal_wear_prth.png",
+        "rarity": "COV",
+        "lowest_price": 423.03,
+        "lowest_prices": [{"lowest_price": 1117.71},{"lowest_price": 1117.71},...],
+        "median_prices": [{"median_price": 1117.71},{"median_price": 1117.71},...],
+        "timestamps": [{"timestamp": "2020-02-23T18:39:07Z"},{"timestamp": "2020-02-24T00:09:48Z"},...],
+        "buyers": [],
+        "sellers": [],
+        "favorite_users": []
+    },
+    {
+        "item_id": 97,
+        "name": "★ StatTrak™ Talon Knife | Forest DDPAT (Battle-Scarred)",
+        "item_image": "/static/csruby_frontend_app/images/star_stattrak_talon_knife_sep_forest_ddpat_prth_battle_scarred_prth.png",
+        "rarity": "COV",
+        "lowest_price": 262.89,
+        "lowest_prices": [{"lowest_price": 230.09},{"lowest_price": 259.96},...],
+        "median_prices": [{"median_price": 230.09},{"median_price": 259.96},...],
+        "timestamps": [{"timestamp": "2020-02-23T18:39:07Z"},{"timestamp": "2020-02-25T00:09:55Z"},...],
+        "buyers": [],
+        "sellers": [],
+        "favorite_users": []
+    },
+    ...
+]
+```
+## Most expensive item
+Returns data about the item most expensive item.
+
+URL : `items/getMostExpensive`
+
+Method : `GET`
+
+Data :
+```
+{
+}
+```
+### Success Response :
+Code : `200 OK`
+
+Content :
+
+```json
+[
+    {
+        "item_id": 79,
+        "name": "★ StatTrak™ Flip Knife | Bright Water (Battle-Scarred)",
+        "item_image": "/static/csruby_frontend_app/images/star_stattrak_flip_knife_sep_bright_water_prth_battle_scarred_prth.png",
+        "rarity": "COV",
+        "lowest_price": 1841.23,
+        "lowest_prices": [{"lowest_price": 1749.47},{"lowest_price": 1753.68},...],
+        "median_prices": [{"median_price": 1749.47},{"median_price": 1753.68},...],
+        "timestamps": [{"timestamp": "2020-02-23T18:39:07Z"},{"timestamp": "2020-02-25T00:09:55Z"},...],
+        "buyers": [],
+        "sellers": [],
+        "favorite_users": []
+    }
+]
+```
