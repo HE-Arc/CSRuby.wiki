@@ -4,7 +4,7 @@ This is an example using `axios`, any other method can be used.
 
 ```JavaScript
 axios({
-  method: [method], // type is string
+  method: [method], // the HTTP method (string)
   url: [url], // the endpoint to call
   data: [data], // JavaScript object
 }).then((response) => {
