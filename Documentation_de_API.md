@@ -1,20 +1,16 @@
-* User
-**Register User**
-----
-  Registers a new user.
-  Returns data about the created user and a token to temporarely uniquely authenticate the user.
+# User
+## Register User
+Registers a new user.
+Returns data about the created user and a token to temporarely uniquely authenticate the user.
 
 * **URL**
-
-  auth/register
+	* auth/register
 
 * **Method:**
-
-  `POST`
+	* `POST`
   
 *  **URL Params**
-
-	 None
+	* None
 
 * **Data Params**
 	* **username**=[string]
@@ -23,7 +19,7 @@
 
 * **Success Response:**
 	* **Code**: 200
-	   **Content**
+	*  **Content**
 ```json
 {
 "user": {
@@ -40,8 +36,8 @@
  
 * **Error Response:**
 	* **Context**: A user with the given email already exists 
-	**Code:** 400 BAD REQUEST 
-    **Content**:  
+	* **Code:** 400 BAD REQUEST 
+	* **Content**:  
 ```json
 {
 "email":["cs ruby_ user with this email address already exists."]
