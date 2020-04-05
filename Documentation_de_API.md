@@ -3,12 +3,8 @@
 Registers a new user.
 Returns data about the created user and a token to temporarely uniquely authenticate the user.
 
-* **URL**
-	* auth/register
-
-* **Method:**
-	* `POST`
-  
+* **URL:** auth/register
+* **Method:** `POST`
 *  **URL Params**
 	* None
 
@@ -31,7 +27,7 @@ Returns data about the created user and a token to temporarely uniquely authenti
 	"user_item_set":  [] 
 	},
 "token":  "f649241cbec737106f3de9b575bbf0cfb7a869f7ce6d3a124400e03b5c71f4bd"
-		}
+}
 ```
  
 * **Error Response:**
@@ -45,7 +41,6 @@ Returns data about the created user and a token to temporarely uniquely authenti
 ```
 
 * **Sample Call:**
-
 ```javascript
 axios.defaults.xsrfCookieName = 'csrftoken';
 axios.defaults.xsrfHeaderName = 'X-CSRFToken';
@@ -54,19 +49,16 @@ axios({
   method: 'post',
   url: '/auth/register',
   data: {
- username: 'toto',
- email: 'toto@toto.ch',
- password: 'totototo'
-}
-})
-.then((response) => {
+	 username: 'toto',
+	 email: 'toto@toto.ch',
+	 password: 'totototo' }
+}).then((response) => {
   if (response.status === 200) {
     ...
   }
-})
-.catch((error) => {
+}).catch((error) => {
   if (error.response) {
     ...
   }
 });
-  ```
+```
