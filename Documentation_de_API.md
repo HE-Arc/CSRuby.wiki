@@ -538,6 +538,8 @@ Example content:
         "favorite_users": []
     }
 ]
+```
+
 ## Fetch a trade (buy, sell, favorite)
 Fetch the trade of a user and item.
 Returns a success message and the trade if it has been found.
