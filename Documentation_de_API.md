@@ -59,6 +59,7 @@ password="[string]"
 ```
 ### Success Response :
 Code : `200 OK`
+
 Content :
 
 ```json
@@ -77,7 +78,8 @@ Content :
  
 ### Error Response :
 Context : A user with the given email already exists 
-Code : 400 BAD REQUEST 
+Code : `400 BAD REQUEST `
+
 Content : 
  
 ```json
