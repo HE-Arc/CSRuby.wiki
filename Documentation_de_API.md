@@ -556,14 +556,14 @@ Content :
 "detail": "Row found",
 "user_item":
 	{
-	"id": [int: trade's id],
-	"item": [int: item's id],
-	"user": [int: user's id],
+	"id": "[int: trade's id]",
+	"item": "[int: item's id]",
+	"user": "[int: user's id]",
 	"buy_created_at": "[datetime: date of creation]",
 	"sell_created_at": "[datetime: date of creation]",
-	"buy_item": [boolean: true or false],
-	"sell_item": [boolean: true or false],
-	"favorite_item": [boolean: true or false]
+	"buy_item": "[boolean: true or false]",
+	"sell_item": "[boolean: true or false]",
+	"favorite_item": "[boolean: true or false]"
 	},
 }
 ```
@@ -603,9 +603,9 @@ Data :
 
 ```json
 {
-"action"="[string: buy/sell/fav]",
-"item_id"="[int: item's id]",
-"authed_user"="[int: authed user's id]"
+"action": "[string: buy/sell/fav]",
+"item_id": "[int: item's id]",
+"authed_user": "[int: authed user's id]"
 }
 ```
 
@@ -656,10 +656,10 @@ Method : `PATCH`
 Data :
 ```json
 {
-"action"="[string: buy/sell/fav]",
-"intention"="[string: add/remove]",
-"trade"="[int: user_item's id]",
-"authed_user"="[int: authed user's id]"
+"action": "[string: buy/sell/fav]",
+"intention": "[string: add/remove]",
+"trade": "[int: user_item's id]",
+"authed_user": "[int: authed user's id]"
 }
 ```
 
