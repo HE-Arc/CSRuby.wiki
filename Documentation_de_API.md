@@ -78,6 +78,7 @@ Content :
  
 ### Error Response :
 Context : A user with the given email already exists 
+
 Code : `400 BAD REQUEST `
 
 Content : 
