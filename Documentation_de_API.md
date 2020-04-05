@@ -538,7 +538,6 @@ Example content:
         "favorite_users": []
     }
 ]
-```
 ## Fetch a trade (buy, sell, favorite)
 Fetch the trade of a user and item.
 Returns a success message and the trade if it has been found.
@@ -604,9 +603,9 @@ Data :
 
 ```json
 {
-action="[string: buy/sell/fav]",
-item_id="[int: item's id]",
-authed_user="[int: authed user's id]"
+"action"="[string: buy/sell/fav]",
+"item_id"="[int: item's id]",
+"authed_user"="[int: authed user's id]"
 }
 ```
 
@@ -657,10 +656,10 @@ Method : `PATCH`
 Data :
 ```json
 {
-action="[string: buy/sell/fav]",
-intention="[string: add/remove]",
-trade="[int: user_item's id]",
-authed_user="[int: authed user's id]"
+"action"="[string: buy/sell/fav]",
+"intention"="[string: add/remove]",
+"trade"="[int: user_item's id]",
+"authed_user"="[int: authed user's id]"
 }
 ```
 
