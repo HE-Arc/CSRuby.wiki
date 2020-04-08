@@ -7,8 +7,6 @@ Lien vers le site déployé : https://csruby.srvz-webapp.he-arc.ch/
 *  [Maquette](Maquette)
 *  [Conception](Conception)
 *  [Descriptif détaillé](descriptif_detaille)
-*  [Déploiement](Deploiement)
-*  [État du logiciel et extensions possible](etatlogext)
 *  [Presentation]()
 *  [Documentation de l'API](Documentation_de_API)
 
