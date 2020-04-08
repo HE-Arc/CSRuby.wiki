@@ -7,7 +7,7 @@ Lien vers le site déployé : https://csruby.srvz-webapp.he-arc.ch/
 *  [Maquette](Maquette)
 *  [Conception](Conception)
 *  [Descriptif détaillé](descriptif_detaille)
-*  [Presentation](https://github.com/HE-Arc/CSRuby/wiki/presentation/Présentation_CSRuby.pdf)
+*  [Presentation](https://github.com/HE-Arc/CSRuby/wiki/presentation/presentation_CSRuby.pdf)
 *  [Documentation de l'API](Documentation_de_API)
 
 # Dépendances
