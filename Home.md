@@ -31,10 +31,14 @@ Outil(s)
 
 Toolkit(s)
 * Fontawesome version 5.13.0
+* Django REST Framework 3.11.0
 
 Framework
 * Django version 3.0.3
 * React.js version 16.12.0
+
+Bilbiothèque(s)
+* Chart.js version 2.9.3
 
 API(s)
 *  [Steam Web API](https://steamcommunity.com/dev?l=french)
