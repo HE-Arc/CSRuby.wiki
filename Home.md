@@ -39,6 +39,3 @@ Framework
 
 Bilbiothèque(s)
 * Chart.js version 2.9.3
-
-API(s)
-*  [Steam Web API](https://steamcommunity.com/dev?l=french)
