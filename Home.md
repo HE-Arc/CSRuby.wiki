@@ -20,9 +20,6 @@ Configuration du serveur local :
 * Python version 3.8.1
 * MySQL version 5.7.24
 
-Configuration du serveur :
-* TODO
-
 Environnement de développement
 * Atom version 1.44.0
 
