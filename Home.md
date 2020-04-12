@@ -33,7 +33,7 @@ Outil(s)
     * Mot de passe: csruby2020
 
 Toolkit(s)
-* TODO
+* Fontawesome version 5.13.0
 
 Framework
 * Django version 3.0.3
