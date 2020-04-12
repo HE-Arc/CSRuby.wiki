@@ -31,7 +31,8 @@ Outil(s)
 
 Toolkit(s)
 * Fontawesome version 5.13.0
-* Django REST Framework 3.11.0
+* Django REST Framework version 3.11.0
+* Bootstrap version 4.4.x
 
 Framework
 * Django version 3.0.3
