@@ -40,3 +40,7 @@ Framework
 
 Bilbiothèque(s)
 * Chart.js version 2.9.3
+
+# Problème connues
+## Version déployé (production)
+* Il y a un problème avec l'authentification sur la version déployé du site. Lorsqu'on est connecté et on rafraîchit la page, la vérification du token d'authentification ne se fait plus correctement et renvoie une erreur. En local se problème n'est pas présent.
